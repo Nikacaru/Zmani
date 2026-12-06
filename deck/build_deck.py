@@ -161,17 +161,16 @@ S.append(slide("Unit economics · Georgia · plan", "Every GEL 0.5 photo leaves 
     "Planning estimates, rounded, in GEL. GEL 2.62 = $1; photos are bought as credit top-ups."))
 
 # 12 · Team
-S.append(slide("Team", "A founder who has done it before, with a technical co-founder",
+S.append(slide("Team", "A founder who has done it before, and the engineer who built it",
     """<div class="team">
       <div class="left">
         <div class="founder"><div class="role">Co-founder &amp; CEO</div><div class="nm">Nika Abashidze</div>
           <div class="fstat"><b>8 yrs</b><span>founder &amp; CEO of caru.ge, a Georgian car marketplace</span></div>
-          <p>500 Startups · TechCrunch Disrupt 2022 · GITA grant · Forbes Georgia 30 Under 30 · YouTube 128K</p></div>
-        <div class="mates">
-          <div><b>Rezi</b><span>Co-founder &amp; CTO, builds the product</span></div>
-          <div><b>Levani</b><span>Growth &amp; paid ads</span></div>
-          <div><b>Giorgi</b><span>Operations</span></div>
-        </div>
+          <p>500 Startups · TechCrunch Disrupt 2022 · GITA grant · Forbes Georgia 30 Under 30 · YouTube 128K · designed ZMANI</p></div>
+        <div class="founder cto"><div class="role">Co-founder &amp; CTO</div><div class="nm">Rezi Gelenidze</div>
+          <div class="fstat"><b>6 yrs</b><span>engineering at global companies, most recently EPAM</span></div>
+          <p>Built the whole ZMANI product: site, backend and AI try-on</p></div>
+        <div class="with">With Levani (growth &amp; paid ads) and Giorgi (operations)</div>
       </div>
       <div class="right"><h3>The budget allows up to 13, hired in stages</h3>
         <div class="row"><div class="ico hot">✦</div><div class="n">5</div><div><b>Product &amp; AI</b><span>developers, product designer</span></div></div>
@@ -317,11 +316,11 @@ h1{font-family:Arial,'Liberation Sans',sans-serif;font-weight:700;font-size:40px
 .wl{position:absolute;bottom:-34px;left:-10px;right:-10px;text-align:center;font-size:15px;color:#555}
 .val h3{font-size:24px;margin-top:40px}.val ul{margin:18px 0 0 22px;font-size:19px;line-height:1.75}
 .muted{color:#777;font-size:16px;line-height:1.5;margin-top:20px}
-.team{display:grid;grid-template-columns:1fr 1fr;gap:60px;margin-top:34px}
-.founder{background:#111;color:#fff;border-radius:12px;padding:32px 36px}
-.founder .role{color:#FF4D2D;font-weight:700;font-size:18px}.founder .nm{font-family:Arial,'Liberation Sans',sans-serif;font-weight:700;font-size:40px;margin:14px 0 16px}
-.fstat{display:flex;gap:16px;align-items:baseline}.fstat b{font-family:Arial,'Liberation Sans',sans-serif;font-size:36px}.fstat span{color:#bbb;font-size:16px;max-width:300px}
-.founder p{color:#aaa;font-size:15px;line-height:1.5;margin-top:16px}
+.team{display:grid;grid-template-columns:1fr 1fr;gap:60px;margin-top:24px}
+.founder{background:#111;color:#fff;border-radius:12px;padding:22px 30px}.founder.cto{background:#F2F2F0;color:#111;margin-top:12px}.founder.cto .fstat span{color:#555}.founder.cto p{color:#666}.with{margin-top:14px;font-size:16px;color:#444}
+.founder .role{color:#FF4D2D;font-weight:700;font-size:18px}.founder .nm{font-family:Arial,'Liberation Sans',sans-serif;font-weight:700;font-size:32px;margin:8px 0 10px}
+.fstat{display:flex;gap:16px;align-items:baseline}.fstat b{font-family:Arial,'Liberation Sans',sans-serif;font-size:30px}.fstat span{color:#bbb;font-size:16px;max-width:300px}
+.founder p{color:#aaa;font-size:15px;line-height:1.45;margin-top:10px}
 .mates{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px}
 .mates div{background:#F2F2F0;border-radius:10px;padding:16px 18px}.mates b{display:block;font-size:19px}.mates span{font-size:14px;color:#666}
 .right h3{font-size:24px;margin-bottom:18px}
